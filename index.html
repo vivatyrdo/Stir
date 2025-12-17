@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+            <img src="images/Logo.svg" alt="Stir Logo">
+        <a href="#" class="header-link">Join our team</a>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <h1>Where creators run their business.</h1>
+                <p class="hero-subtext">Meet Stir. The financial studio for collaborating, splitting revenue, money management and metrics—all in one place</p>
+                
+                <div class="email-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Get started</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="marquee-section">
+            <div class="marquee-track" id="marqueeTrack">
+                <div class="creator-card">
+                    <div class="badge"><strong>Almack</strong>Youtuber</div>
+                    <img src="images/run-string2.png" alt="Creator">
+                    <div class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#FF0000" class="bi bi-youtube" viewBox="0 0 16 16">
+                            <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="creator-card">
+                    <div class="badge"><strong>Liza Koshy</strong>Creator</div>
+                    <img src="images/run-string1.png" alt="Creator">
+                    <div class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#E4405F" class="bi bi-instagram" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#FF0000" class="bi bi-youtube" viewBox="0 0 16 16">
+                            <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#1DA1F2" class="bi bi-twitter" viewBox="0 0 16 16">
+                            <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+                        </svg>
+                    </div>
+                    
+                </div>
+                <div class="creator-card">
+                    <div class="badge"><strong>Peter Hollens</strong>Musician</div>
+                    <img src="images/run-string4.png" alt="Creator">
+                    <div class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#FF0000" class="bi bi-youtube" viewBox="0 0 16 16">
+                            <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#1DA1F2" class="bi bi-twitter" viewBox="0 0 16 16">
+                            <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="creator-card">
+                    <div class="badge"><strong>Jessica</strong>Streamer</div>
+                    <img src="images/run-string3.png" alt="Creator">
+                    <div class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#E4405F" class="bi bi-instagram" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#FF0000" class="bi bi-youtube" viewBox="0 0 16 16">
+                            <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="creator-card">
+                    <div class="badge"><strong>Casey</strong>Podcaster</div>
+                    <img src="images/run-string5.png" alt="Creator">
+                    <div class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#E4405F" class="bi bi-instagram" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="dashboard-wrapper">
+            <div class="dashboard-ui">
+                <div class="dash-top-bar">
+                    <div class="dash-nav-item active"><span class="icon"><img src="images/home-icon.svg" alt=""></span> Home</div>
+                    <div class="dash-nav-item"><span class="icon"><img src="images/pay-icon.svg" alt=""></span> Pay</div>
+                    <div class="dash-nav-item"><span class="icon"><img src="images/splits-icon.svg" alt=""></span> Splits</div>
+                    <div class="dash-nav-item"><span class="icon"><img src="images/collectives-icon.svg" alt=""></span> Collectives</div>
+                </div>
+
+                <div class="dash-body">
+                    <div class="dash-header-row">
+                        <h2>Good morning, Suzie.</h2>
+                        <div class="dash-actions">
+                            <button class="btn-light">New payment</button>
+                            <button class="btn-dark">New split</button>
+                        </div>
+                    </div>
+
+                    <div class="dash-stats-row">
+                        <div class="stat-main">
+                            <span class="stat-label">Your business revenue</span>
+                            <div class="stat-value-group">
+                                <span class="stat-number">$13,408.60</span>
+                                <span class="stat-trend">▲ $1222.79 (120%) in the last month</span>
+                            </div>
+                        </div>
+                        <div class="stat-filter">
+                            <button>This year ▼</button>
+                        </div>
+                    </div>
+
+                    <div class="dash-chart-area">
+                        <div class="chart-y-axis">
+                            <span>$20k</span>
+                            <span>$10k</span>
+                            <span>$5k</span>
+                            <span>0</span>
+                        </div>
+                        <div class="chart-visual">
+                            <svg viewBox="0 0 1000 300" preserveAspectRatio="none">
+                                <defs>
+                                    <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#bbf7ee"/>
+                                        <stop offset="100%" stop-color="#e0fbf8" stop-opacity="0.3"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M0,280 
+                                         L50,260 L100,260 L150,230 L200,220 
+                                         L220,150 L250,140 L300,130 L350,100 L420,100 
+                                         L450,130 L500,120 L550,140 L600,150 L630,180 
+                                         L650,140 L680,170 L700,120 L750,140 L800,140 
+                                         L1000,140 L1000,300 L0,300 Z" 
+                                      fill="url(#chartGradient)" stroke="none"/>
+                                <path d="M0,280 
+                                         L50,260 L100,260 L150,230 L200,220 
+                                         L220,150 L250,140 L300,130 L350,100 L420,100 
+                                         L450,130 L500,120 L550,140 L600,150 L630,180 
+                                         L650,140 L680,170 L700,120 L750,140 L800,140 
+                                         L1000,140" 
+                                      fill="none" stroke="#7ce4d8" stroke-width="2"/>
+                            </svg>
+                            <div class="chart-lines">
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-x-axis">
+                        <span>January</span><span>February</span><span>March</span><span>April</span>
+                        <span>May</span><span>June</span><span>July</span><span>August</span>
+                        <span>September</span><span>October</span><span>November</span><span>December</span>
+                    </div>
+
+                    <div class="dash-cards-grid">
+                        <div class="dash-card">
+                            <div class="card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bank" viewBox="0 0 16 16">
+                                    <path d="m8 0 6.61 3h.89a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5H15v7a.5.5 0 0 1 .485.38l.5 2a.498.498 0 0 1-.485.62H.5a.498.498 0 0 1-.485-.62l.5-2A.5.5 0 0 1 1 13V6H.5a.5.5 0 0 1-.5-.5v-2A.5.5 0 0 1 .5 3h.89zM3.777 3h8.447L8 1zM2 6v7h1V6zm2 0v7h2.5V6zm3.5 0v7h1V6zm2 0v7H12V6zM13 6v7h1V6zm2-1V4H1v1zm-.39 9H1.39l-.25 1h13.72z"/>
+                                </svg>
+                                In the bank</div>
+                            <div class="card-amount">$2310.00</div>
+                            <a href="#" class="card-link">Transfer to bank</a>
+                        </div>
+                        <div class="dash-card">
+                            <div class="card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-calendar-week" viewBox="0 0 16 16">
+                                    <path d="M11 6.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm-3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm-5 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z"/>
+                                    <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/>
+                                </svg>
+                                Upcoming</div>
+                            <div class="card-amount">$812.10</div>
+                            <a href="#" class="card-link">View upcoming payments</a>
+                        </div>
+                        <div class="dash-card media-card">
+                            <img src="images/video-preview.png" class="video-img" alt="Video Thumbnail">
+                            <div class="media-overlay">
+                                <span>Getting started with Stir</span>
+                                <small>2:34</small>
+                                <div class="play-btn">▶</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="trusted-section">
+    <h2>Trusted by leaders of the<br>creative community</h2>
+    
+    <div class="slider-container">
+        <div class="slider-wrapper" id="sliderWrapper">
+            <div class="slide">
+                <img src="images/swiper-img1.png" alt="Leader 1">
+            </div>
+            <div class="slide">
+                <img src="images/swiper-img2.jpg" alt="Leader 2">
+            </div>
+            <div class="slide">
+                <img src="images/swiper-img3.jpg" alt="Leader 3">
+            </div>
+        </div>
+        
+        <div class="slider-controls">
+            <button class="nav-btn prev" id="btnPrev">←</button>
+            <button class="nav-btn next" id="btnNext">→</button>
+        </div>
+    </div>
+</section>
+
+
+
+        <div class="content-spacer"></div>
+
+        <section class="goal-section">
+    <div class="goal-content">
+        <span class="goal-label">Welcome to Stir</span>
+        <h2 class="goal-text">Our goal is to make every aspect of running your creator business simple so you can be creative and change the world.</h2>
+    </div>
+</section>
+
+<section class="organized-section">
+    <div class="org-header">
+        <div class="pill-badge">
+            <span class="icon"><img src="images/home-icon2.png" alt=""></span> Home
+        </div>
+        <p class="org-subtitle">Your entire business at a glance</p>
+        <h2 class="org-title">Stay organized. Without any extra work.</h2>
+        
+        <div class="crossed-words">
+            <span class="cross-word">Spreadsheets</span>
+            <span class="cross-word">Notes App</span>
+            <span class="cross-word">Quickbooks</span>
+        </div>
+    </div>
+
+    <div class="org-content">
+        <div class="revenue-card">
+            <div class="rev-header">
+                <span>Revenue Breakdown</span>
+                <div class="rev-header-right">
+                    <span>Year to date</span>
+                    <span>Breakdown</span>
+                    <span>This month</span>
+                </div>
+            </div>
+            
+            <div class="rev-row">
+                <div class="rev-source">
+                    <img src="images/work-icon2.png" alt="Icon">
+                    <div>
+                        <strong>Patreon</strong>
+                        <small>Paid today</small>
+                    </div>
+                </div>
+                <div class="rev-data">
+                    <span>$4270.05</span>
+                    <span>45%</span>
+                    <span>$654.10</span>
+                </div>
+            </div>
+
+            <div class="rev-row">
+                <div class="rev-source">
+                    <img src="images/work-icon6.png" alt="Icon">
+                    <div>
+                        <strong>Twitch</strong>
+                        <small>Paid yesterday</small>
+                    </div>
+                </div>
+                <div class="rev-data">
+                    <span>$300.23</span>
+                    <span>3%</span>
+                    <span>$91.30</span>
+                </div>
+            </div>
+
+            <div class="rev-row">
+                <div class="rev-source">
+                    <img src="images/work-icon1.png" alt="Icon">
+                    <div>
+                        <strong>YouTube</strong>
+                        <small>Paid on April 21</small>
+                    </div>
+                </div>
+                <div class="rev-data">
+                    <span>$3500.28</span>
+                    <span>36%</span>
+                    <span>$700.23</span>
+                </div>
+            </div>
+
+            <div class="rev-row">
+                <div class="rev-source">
+                    <img src="images/work-icon3.png" alt="Icon">
+                    <div>
+                        <strong>Shopify</strong>
+                        <small>Paid on April 16</small>
+                    </div>
+                </div>
+                <div class="rev-data">
+                    <span>$1125.13</span>
+                    <span>12%</span>
+                    <span>$163.82</span>
+                </div>
+            </div>
+
+            <div class="rev-row">
+                <div class="rev-source">
+                    <img src="images/work-icon7.png" alt="Icon">
+                    <div>
+                        <strong>Substack</strong>
+                        <small>Paid on April 4</small>
+                    </div>
+                </div>
+                <div class="rev-data">
+                    <span>$382.46</span>
+                    <span>4%</span>
+                    <span>$56.39</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="works-with-card">
+            <div class="works-text">
+                <h3>Works with all the ways you make money</h3>
+                <p>Missing one you need? We’ll add it.</p>
+            </div>
+            <div class="works-icons-grid">
+                <img src="images/work-icon1.png" alt="Icon">
+                <img src="images/work-icon2.png" alt="Icon">
+                <img src="images/work-icon3.png" alt="Icon">
+                <img src="images/work-icon4.png" alt="Icon">
+                <img src="images/work-icon5.png" alt="Icon">
+                <img src="images/work-icon6.png" alt="Icon">
+                <img src="images/work-icon7.png" alt="Icon">
+                <img src="images/work-icon8.png" alt="Icon">
+                <img src="images/work-icon9.png" alt="Icon">
+                <img src="images/work-icon10.png" alt="Icon">
+                <img src="images/work-icon11.png" alt="Icon">
+                <img src="images/work-icon12.png" alt="Icon">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="payments-section">
+    <div class="pay-header">
+        <div class="pay-badge">
+            <span class="icon">$</span> Pay
+        </div>
+        <p class="pay-sub">Free. Instant. Professional.</p>
+        <h2 class="pay-title">Payments built for creators.</h2>
+    </div>
+
+    <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="feature-card">
+            <div class="f-text">
+                <h3>Never pay a fee again</h3>
+                <p>Send and receive for free. Keep the 2.9% and reinvest it back into your business.</p>
+            </div>
+            <div class="f-visual mobile-mockup">
+                <img src="images/payment-img1.png" alt="Phone UI Payment">
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card">
+            <div class="f-text">
+                <h3>Put your 1099’s on autopilot</h3>
+                <p>We’ll automate your paperwork so tax time is simple, like it should be.</p>
+            </div>
+            <div class="f-visual ui-card-mockup">
+                <img src="images/payment-img2.png" alt="Tax Automation UI">
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card">
+            <div class="f-text">
+                <h3>Bank-to-bank in literally seconds</h3>
+                <p>Stir deposits money instantly into your accounts. Never wait 3-5 business days again.</p>
+            </div>
+            <div class="f-visual notify-mockup">
+                <img src="images/payment-img3.png" alt="Notifications UI">
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card">
+            <div class="f-text">
+                <h3>Wherever you do business</h3>
+                <p>iMessage, Instagram, or even Discord - Pay meets you wherever you need it.</p>
+            </div>
+            <div class="f-visual chat-mockup">
+                <img src="images/payment-img4.png" alt="iMessage UI">
+            </div>
+        </div>
+    </div>
+
+    <div class="pay-footer">
+        <div class="pf-left">
+            <h2>And we’re just<br>getting started</h2>
+            <a href="#" class="pf-link">Come work with us <span>→</span></a>
+        </div>
+        <div class="pf-right">
+            <ul class="roadmap-list">
+                <li>Coming soon</li>
+                <li>Brand partnerships</li>
+                <li>Content linking</li>
+                <li>Public payment profiles</li>
+                <li>Scheduled payments</li>
+                <li>Batch sends</li>
+                <li>Send via DM</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="splits-section">
+    <div class="splits-header">
+        <div class="split-badge">
+            <span class="icon"><img src="images/splits-icon2.svg" alt=""></span> Splits
+        </div>
+        <p class="split-subtitle">If you want to go far, go together</p>
+        <div class="split-title-wrapper">
+            <img src="images/left-arrow.svg" class="arrow-decor left" alt="Arrow Left">
+            <h2>Get creative with others in<br>just a Split.</h2>
+            <img src="images/right-arrow.svg" class="arrow-decor right" alt="Arrow Right">
+        </div>
+    </div>
+
+    <div class="splits-content-container">
+        <div class="splits-info">
+            <h3>Split the revenue on a video, a line of merch, or that latest and greatest podcast. The possibilities are endless when you share upside together.</h3>
+            
+            <div class="supported-area">
+                <span class="supp-label">SUPPORTED PLATFORMS</span>
+                <div class="platforms-list">
+                    <div class="plat-pill"><img src="images/work-icon1.png" alt="Icon"> YouTube</div>
+                    <div class="plat-pill"><img src="images/work-icon2.png" alt="Icon"> Patreon</div>
+                    <div class="plat-pill"><img src="images/work-icon3.png" alt="Icon"> Shopify</div>
+                    <div class="plat-pill"><img src="images/work-icon4.png" alt="Icon"> Anchor</div>
+                    <div class="plat-pill"><img src="images/work-icon11.png" alt="Icon"> Stripe</div>
+                    <div class="plat-pill"><img src="images/work-icon12.png" alt="Icon"> OnlyFans</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="splits-ui-mockup">
+            <div class="split-window">
+                <div class="sw-header">
+                    <strong>New Split</strong>
+                    <span>What would you like to split?</span>
+                </div>
+                <div class="sw-body">
+                    <div class="sw-grid">
+                        <div class="sw-card">
+                            <div class="sw-icon"><img src="images/work-icon1.png" alt="YT"></div>
+                            <h4>YouTube</h4>
+                            <p>Split a single video or an entire channel. Pays out on the 21st.</p>
+                        </div>
+                        <div class="sw-card">
+                            <div class="sw-icon"><img src="images/work-icon2.png" alt="Pat"></div>
+                            <h4>Patreon</h4>
+                            <p>Split a Patreon channel with anyone. Pays out whenever Patreon pays.</p>
+                        </div>
+                        <div class="sw-card">
+                            <div class="sw-icon"><img src="images/work-icon3.png" alt="Str"></div>
+                            <h4>Stripe</h4>
+                            <p>Split anything that uses Stripe. Pays out whenever Stripe pays.</p>
+                        </div>
+                        <div class="sw-card">
+                            <div class="sw-icon"><img src="images/work-icon4.png" alt="Anc"></div>
+                            <h4>Anchor</h4>
+                            <p>Split a Podcast with anyone. Pays out whenever Anchor pays.</p>
+                        </div>
+                        <div class="sw-card">
+                            <div class="sw-icon"><img src="images/work-icon11.png" alt="OF"></div>
+                            <h4>OnlyFans</h4>
+                            <p>Split a OnlyFans account with anyone. Pays out whenever OnlyFans pays.</p>
+                        </div>
+                        <div class="sw-card">
+                            <div class="sw-icon"><img src="images/work-icon12.png" alt="Shop"></div>
+                            <h4>Shopify</h4>
+                            <p>Split a store or just a single item. Pays out whenever Shopify pays you.</p>
+                        </div>
+                    </div>
+                    <div class="sw-footer">
+                        <button class="btn-req">Request a Platform</button>
+                        <button class="btn-next">Next →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="collectives-section">
+    <div class="coll-header">
+        <div class="coll-badge">
+            <span class="icon"><img src="images/collectives-icon2.svg" alt=""></span> Collectives
+        </div>
+        <p class="coll-subtitle">Co-opportunity Knocks</p>
+        <h2 class="coll-title">Collectives: The future of<br>collab culture</h2>
+        <p class="coll-coming-soon">Coming later this year</p>
+    </div>
+
+    <div class="collectives-ui-wrapper">
+        <div class="coll-dashboard">
+            <div class="cd-top-bar">
+                <div class="cd-logo">stir</div>
+                <div class="cd-nav">
+                    <span><img src="images/home-icon.svg" alt=""> Home</span>
+                    <span><img src="images/pay-icon.svg" alt=""> Pay</span>
+                    <span><img src="images/splits-icon.svg" alt=""> Splits</span>
+                    <span class="active"><img src="images/collectives-icon3.svg" alt=""> Collectives</span>
+                </div>
+                <div class="cd-user">
+                    <img src="images/ross-img.png" alt="Avatar">
+                    <span>Ross Campbell ▼</span>
+                </div>
+            </div>
+
+            <div class="cd-body">
+                <div class="cd-sidebar">
+                    <div class="sb-section">
+                        <h4>Collectives <span>+</span></h4>
+                        <div class="sb-item active">
+                            <img src="images/the-future-icon.png" alt="Icon"> The Future
+                        </div>
+                        <div class="sb-item">
+                            <img src="images/creative-alligiance.png" alt="Icon"> Creative Allegiance
+                        </div>
+                    </div>
+                    <div class="sb-section">
+                        <h4>Shared with me</h4>
+                        <div class="sb-item">
+                            <img src="images/the-sunday-energy.png" alt="Icon"> The Sunday Energy
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cd-main-content">
+                    <div class="cd-hero">
+                        <div class="cd-hero-left">
+                            <img src="images/the-future-icon.png" class="hero-avatar" alt="Group Avatar">
+                            <h2>The Future</h2>
+                        </div>
+                        <div class="cd-hero-right">
+                            <div class="add-btn">+</div>
+                            <div class="avatars-stack">
+                                <img src="images/man1-icon.png" alt="User">
+                                <img src="images/man2-icon.png" alt="User">
+                                <img src="images/man3-icon.png" alt="User">
+                                <span class="more-count">+4</span>
+                            </div>
+                            <button class="btn-create">Create new</button>
+                            <span class="settings-icon">⚙</span>
+                        </div>
+                    </div>
+
+                    <div class="cd-tabs">
+                        <span class="active">Home</span>
+                        <span>Projects</span>
+                        <span>Splits</span>
+                        <span>Expenses</span>
+                    </div>
+
+                    <div class="cd-chart-container">
+    <div class="chart-header">
+        <h3>Revenue</h3>
+        <button class="year-select">This year ▼</button>
+    </div>
+    
+    <div class="complex-chart-area">
+        <div class="cc-y-axis">
+            <span>$30k</span>
+            <span>$10k</span>
+            <span>$5k</span>
+            <span>0</span>
+        </div>
+        
+        <div class="cc-visual">
+            <div class="cc-grid-lines">
+                <div class="cc-line"></div>
+                <div class="cc-line"></div>
+                <div class="cc-line"></div>
+                <div class="cc-line"></div>
+            </div>
+
+            <svg viewBox="0 0 1000 300" preserveAspectRatio="none">
+                <defs>
+                    <linearGradient id="gradPurple" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#6d54ff" stop-opacity="0.2"/>
+                        <stop offset="100%" stop-color="#6d54ff" stop-opacity="0"/>
+                    </linearGradient>
+                    <linearGradient id="gradGreen" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#50cba3" stop-opacity="0.2"/>
+                        <stop offset="100%" stop-color="#50cba3" stop-opacity="0"/>
+                    </linearGradient>
+                    <pattern id="patternDots" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+                        <circle cx="1" cy="1" r="1" fill="rgba(0,0,0,0.05)"/>
+                    </pattern>
+                </defs>
+
+                <path d="M0,300 L100,300 L200,300 L250,250 L300,220 L350,220 L400,240 L450,200 L500,160 L600,160 L650,200 L700,190 L750,220 L800,180 L850,230 L900,260 L950,220 L1000,220 L1000,300 Z" 
+                      fill="url(#gradPurple)"/>
+                <path d="M0,300 L100,300 L200,300 L250,250 L300,220 L350,220 L400,240 L450,200 L500,160 L600,160 L650,200 L700,190 L750,220 L800,180 L850,230 L900,260 L950,220 L1000,220" 
+                      fill="none" stroke="#8b72ff" stroke-width="2"/>
+
+                <path d="M0,300 L150,300 L200,280 L230,280 L250,250 L280,260 L300,220 L350,180 L400,180 L450,190 L500,200 L550,190 L600,210 L650,200 L700,170 L750,180 L800,130 L850,100 L900,90 L1000,80 L1000,300 Z" 
+                      fill="url(#gradGreen)"/>
+                <path d="M0,300 L150,300 L200,280 L230,280 L250,250 L280,260 L300,220 L350,180 L400,180 L450,190 L500,200 L550,190 L600,210 L650,200 L700,170 L750,180 L800,130 L850,100 L900,90 L1000,80" 
+                      fill="none" stroke="#50cba3" stroke-width="2"/>
+            </svg>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="team-cta-section">
+    <div class="team-cta-content">
+        <h2>We've got something for everyone: for maximum effectiveness, set up your entire team on Stir.</h2>
+    </div>
+</section>
+
+<section class="case-study-section">
+    <div class="cs-slider-container">
+        <div class="cs-track" id="csTrack">
+            
+            <div class="cs-slide theme-beige">
+                <div class="cs-slide-inner">
+                    <div class="cs-left-col">
+                        <span class="cs-number">01</span>
+                        <span class="cs-vertical-label">Creator</span>
+                    </div>
+                    <div class="cs-visual">
+                        <img src="images/swiper-img.png" alt="Eric Decker">
+                        <div class="cs-name-overlay">Eric Decker</div>
+                    </div>
+                    <div class="cs-content">
+                        <div class="cs-tag">Airrack | Case Study</div>
+                        <blockquote>
+                            "Stir is the secret weapon of the creator world. I have multiple 12+ person splits running on Stir right now. It's a game-changer for creators who strive to stay a cut above the rest."
+                        </blockquote>
+                        
+                        <div class="cs-stats-table">
+                            <div class="cs-table-header">
+                                <span>Channels</span>
+                                <span>Activity</span>
+                            </div>
+                            <div class="cs-table-row">
+                                <div class="cs-channel">
+                                    <img src="images/work-icon1.png" alt="Icon"> YouTube
+                                </div>
+                                <div class="cs-activity">Splits, Home</div>
+                            </div>
+                            <div class="cs-table-row">
+                                <div class="cs-channel">
+                                    <img src="images/work-icon3.png" alt="Icon"> Airrack.Shop
+                                </div>
+                                <div class="cs-activity">Merch</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-slide theme-yellow">
+                <div class="cs-slide-inner">
+                    <div class="cs-left-col">
+                        <span class="cs-number">02</span>
+                        <span class="cs-vertical-label">Editor</span>
+                    </div>
+                    <div class="cs-visual">
+                        <img src="images/swiper-img.png" alt="Editor Photo">
+                        <div class="cs-name-overlay">Mack Hopkins</div>
+                    </div>
+                    <div class="cs-content">
+                        <div class="cs-tag">Editors | Case Study</div>
+                        <blockquote>
+                            "Before Stir, managing payouts for the team was a nightmare of spreadsheets and manual transfers. Now it's automated, instant, and transparent. We can focus on editing, not accounting."
+                        </blockquote>
+                        
+                        <div class="cs-stats-table">
+                            <div class="cs-table-header">
+                                <span>Channels</span>
+                                <span>Activity</span>
+                            </div>
+                            <div class="cs-table-row">
+                                <div class="cs-channel">
+                                    <img src="images/work-icon1.png" alt="Icon"> Main Channel
+                                </div>
+                                <div class="cs-activity">Splits</div>
+                            </div>
+                            <div class="cs-table-row">
+                                <div class="cs-channel">
+                                    <img src="images/work-icon3.png" alt="Icon"> Shorts
+                                </div>
+                                <div class="cs-activity">Splits, Pay</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-slide theme-beige">
+                <div class="cs-slide-inner">
+                    <div class="cs-left-col">
+                        <span class="cs-number">03</span>
+                        <span class="cs-vertical-label">Manager</span>
+                    </div>
+                    <div class="cs-visual">
+                        <img src="images/swiper-img.png" alt="Manager Photo">
+                        <div class="cs-name-overlay">Sarah Jones</div>
+                    </div>
+                    <div class="cs-content">
+                        <div class="cs-tag">Management | Case Study</div>
+                        <blockquote>
+                            "Stir gives us the infrastructure of a major media company without the overhead. Onboarding new talent and setting up revenue splits takes seconds instead of days."
+                        </blockquote>
+                        
+                        <div class="cs-stats-table">
+                            <div class="cs-table-header">
+                                <span>Channels</span>
+                                <span>Activity</span>
+                            </div>
+                            <div class="cs-table-row">
+                                <div class="cs-channel">
+                                    <img src="images/work-icon1.png" alt="Icon"> Podcast
+                                </div>
+                                <div class="cs-activity">Splits, Home</div>
+                            </div>
+                            <div class="cs-table-row">
+                                <div class="cs-channel">
+                                    <img src="images/work-icon3.png" alt="Icon"> Brand Deals
+                                </div>
+                                <div class="cs-activity">Invoicing</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="cs-controls">
+            <button class="cs-btn prev" id="csPrev">←</button>
+            <button class="cs-btn next" id="csNext">→</button>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="security-section">
+    <div class="security-bg-layer">
+        <div class="code-grid" id="codeGrid"></div>
+        <div class="fade-overlay"></div>
+    </div>
+
+    <div class="container-security">
+        <div class="sec-content-wrapper">
+            <span class="sec-label">Serious about security</span>
+            <h2 class="sec-title">Our top priority is keeping your data safe and secure.</h2>
+            
+            <ul class="sec-list">
+                <li>
+                    <span class="check-icon">
+                        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 5L4.5 8.5L13 1" stroke="#ff5a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    We will never (ever) share your data
+                </li>
+                <li>
+                    <span class="check-icon">
+                        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 5L4.5 8.5L13 1" stroke="#ff5a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    Secured by TLS (SSL) 256-bit bank-level encryption
+                </li>
+                <li>
+                    <span class="check-icon">
+                        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 5L4.5 8.5L13 1" stroke="#ff5a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    We’re a multi-creator network, not an MCN
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="features-overview-section">
+    <div class="fo-header">
+        <p class="fo-subtitle">Less Administration, More Imagination</p>
+        <h2 class="fo-title">Get your business up and<br>running on Stir</h2>
+    </div>
+
+    <div class="fo-grid">
+        <!-- Card 1 -->
+        <div class="fo-card">
+                <img src="images/home-icon3.png" alt="Home Icon">
+            <h3>Home</h3>
+            <p>Everything your creator business needs collected in one easy-to-use place.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="fo-card">
+                <img src="images/pay-icon2.png" alt="Pay Icon">
+            <h3>Pay</h3>
+            <p>Free, fast, and professional. Modern payments for your modern business.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="fo-card">
+                <img src="images/splits-icon3.png" alt="Splits Icon">
+            <h3>Splits</h3>
+            <p>Compensate collaborators with three clicks. Creativity is better with aligned incentives.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="fo-card">
+                <img src="images/collectives-icon4.png" alt="Collectives Icon">
+            <h3>Collectives</h3>
+            <p>Spin up joint ventures in seconds. It's multiplayer mode for your business.</p>
+        </div>
+    </div>
+</section>
+
+<section class="creators-section">
+    <div class="creators-container">
+        <div class="creators-header">
+            <h2>We're creators too</h2>
+            <p>Occasionally, we produce one-off projects that are in pursuit of our mission of enabling creators to run great businesses, own their content, and build a direct relationship with their audience.</p>
+            
+            <form class="simple-email-form">
+                <input type="email" placeholder="Enter your email">
+            </form>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-item">
+                <div class="project-card">
+                    <img src="images/creators-img1.png" alt="Dogs Background">
+                    <div class="project-overlay">
+                        <h3>Presubscribe</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-item">
+                <div class="project-card">
+                    <img src="images/creators-img2.png" alt="Cactus Background">
+                    <div class="project-overlay">
+                        <h3>Only<br>Tweets</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-item">
+                <div class="project-card">
+                    <img src="images/creators-img3.png" alt="Merch Background">
+                    <div class="project-overlay">
+                        <h3>MerchWith</h3>
+                    </div>
+                </div>
+                <p class="project-caption">Merch collabs by creators who never met</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        
+        <div class="footer-top">
+            <div class="ft-left">
+                <h2>Cheers to a more<br>imaginative world.</h2>
+                <form class="footer-form">
+                    <input type="email" placeholder="Subscribe for updates">
+                    <button type="submit">ok</button>
+                </form>
+            </div>
+            <div class="ft-right">
+                <img src="images/logo-icon.svg" alt="Stir Logo" class="footer-logo">
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="fb-socials">
+                <a href="#" class="social-link">
+                    <span class="icon-wrap"><img src="images/Insta-icon2.svg" alt="IG"></span> Instagram
+                </a>
+                <a href="#" class="social-link">
+                    <span class="icon-wrap"><img src="images/twitter-icon2.svg" alt="TW"></span> Twitter
+                </a>
+            </div>
+            <div class="fb-links">
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+                <span class="copyright">© Stir 2021</span>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
